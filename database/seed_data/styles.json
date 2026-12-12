@@ -1,0 +1,12 @@
+[
+  {"style_no": "HM-TS-2041", "description": "Basic crew-neck T-shirt",  "buyer": "H&M"},
+  {"style_no": "HM-JK-3310", "description": "Padded winter jacket",     "buyer": "H&M"},
+  {"style_no": "ZR-PL-1182", "description": "Pique polo shirt",         "buyer": "Zara / Inditex"},
+  {"style_no": "ZR-DN-4470", "description": "Denim shorts",             "buyer": "Zara / Inditex"},
+  {"style_no": "UQ-HD-5521", "description": "Fleece pullover hoodie",   "buyer": "Uniqlo"},
+  {"style_no": "UQ-TR-2208", "description": "Jogger trousers",          "buyer": "Uniqlo"},
+  {"style_no": "GP-SH-7314", "description": "Oxford button-down shirt", "buyer": "Gap Inc."},
+  {"style_no": "NX-DR-6105", "description": "Midi dress",               "buyer": "Next plc"},
+  {"style_no": "MS-KN-8842", "description": "Knit cardigan",            "buyer": "Marks & Spencer"},
+  {"style_no": "MS-BR-9001", "description": "Cotton boxer shorts",      "buyer": "Marks & Spencer"}
+]

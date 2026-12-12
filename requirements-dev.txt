@@ -1,0 +1,5 @@
+# Extra packages for testing and building the .exe  (pip install -r requirements-dev.txt)
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27
+pyinstaller>=6.6

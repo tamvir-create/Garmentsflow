@@ -1,0 +1,5 @@
+[
+  {"username": "admin",   "full_name": "System Administrator", "email": "admin@garmentflow.local",   "role": "admin",   "password": "Admin@12345"},
+  {"username": "planner", "full_name": "Production Planner",   "email": "planner@garmentflow.local", "role": "planner", "password": "Planner@12345"},
+  {"username": "viewer",  "full_name": "Management Viewer",    "email": "viewer@garmentflow.local",  "role": "viewer",  "password": "Viewer@12345"}
+]

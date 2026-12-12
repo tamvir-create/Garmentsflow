@@ -1,0 +1,8 @@
+[
+  {"name": "H&M",              "country": "Sweden",  "contact_email": "sourcing@hm.example"},
+  {"name": "Zara / Inditex",   "country": "Spain",   "contact_email": "sourcing@zara.example"},
+  {"name": "Uniqlo",           "country": "Japan",   "contact_email": "sourcing@uniqlo.example"},
+  {"name": "Gap Inc.",         "country": "USA",     "contact_email": "sourcing@gap.example"},
+  {"name": "Next plc",         "country": "UK",      "contact_email": "sourcing@next.example"},
+  {"name": "Marks & Spencer",  "country": "UK",      "contact_email": "sourcing@ms.example"}
+]

@@ -1,0 +1,11 @@
+[
+  {"code": "L-01", "name": "Sewing Line 1", "daily_capacity": 1200, "is_active": true,  "sort_order": 1},
+  {"code": "L-02", "name": "Sewing Line 2", "daily_capacity": 1200, "is_active": true,  "sort_order": 2},
+  {"code": "L-03", "name": "Sewing Line 3", "daily_capacity": 1000, "is_active": true,  "sort_order": 3},
+  {"code": "L-04", "name": "Sewing Line 4", "daily_capacity": 1000, "is_active": true,  "sort_order": 4},
+  {"code": "L-05", "name": "Sewing Line 5", "daily_capacity": 900,  "is_active": true,  "sort_order": 5},
+  {"code": "L-06", "name": "Sewing Line 6", "daily_capacity": 900,  "is_active": true,  "sort_order": 6},
+  {"code": "L-07", "name": "Sewing Line 7", "daily_capacity": 1500, "is_active": true,  "sort_order": 7},
+  {"code": "L-08", "name": "Sewing Line 8", "daily_capacity": 800,  "is_active": true,  "sort_order": 8},
+  {"code": "L-09", "name": "Sample Line (inactive)", "daily_capacity": 300, "is_active": false, "sort_order": 9}
+]

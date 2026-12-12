@@ -1,0 +1,4 @@
+[
+  {"offset_days": 12, "name": "Public holiday"},
+  {"offset_days": 25, "name": "Factory maintenance day"}
+]

@@ -1,0 +1,19 @@
+# secrets and local files
+.env
+*.db
+*.db-wal
+*.db-shm
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# IDE
+.idea/
+.vscode/
+# logs and build output
+logs/*.log*
+build/
+dist/
+*.spec.bak

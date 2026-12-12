@@ -1,0 +1,26 @@
+[
+  {"line": "L-01", "style": "HM-TS-2041", "po": "PO-24101", "qty": 14400, "target": 1200, "start": -30, "days": 14, "delivery_after_end": 10, "profile": "completed"},
+  {"line": "L-01", "style": "ZR-PL-1182", "po": "PO-24118", "qty": 16800, "target": 1200, "start": -13, "days": 16, "delivery_after_end": 8,  "profile": "running"},
+  {"line": "L-01", "style": "UQ-HD-5521", "po": "PO-24133", "qty": 12000, "target": 1200, "start": 4,   "days": 10, "delivery_after_end": 12, "profile": "planned"},
+
+  {"line": "L-02", "style": "HM-JK-3310", "po": "PO-24102", "qty": 9000,  "target": 900,  "start": -25, "days": 12, "delivery_after_end": 9,  "profile": "completed"},
+  {"line": "L-02", "style": "ZR-DN-4470", "po": "PO-24120", "qty": 10800, "target": 900,  "start": -8,  "days": 15, "delivery_after_end": 7,  "profile": "running"},
+  {"line": "L-02", "style": "GP-SH-7314", "po": "PO-24121", "qty": 3000,  "target": 300,  "start": -2,  "days": 14, "delivery_after_end": 9,  "profile": "running"},
+
+  {"line": "L-03", "style": "NX-DR-6105", "po": "PO-24095", "qty": 8000,  "target": 800,  "start": -20, "days": 12, "delivery_after_end": 3,  "profile": "delayed"},
+  {"line": "L-03", "style": "MS-KN-8842", "po": "PO-24140", "qty": 15000, "target": 1000, "start": 1,   "days": 21, "delivery_after_end": 10, "profile": "planned"},
+
+  {"line": "L-04", "style": "UQ-TR-2208", "po": "PO-24110", "qty": 11000, "target": 1000, "start": -5,  "days": 13, "delivery_after_end": 3,  "profile": "running"},
+  {"line": "L-04", "style": "MS-BR-9001", "po": "PO-24150", "qty": 12000, "target": 1000, "start": 10,  "days": 15, "delivery_after_end": 9,  "profile": "planned"},
+
+  {"line": "L-05", "style": "HM-TS-2041", "po": "PO-24125", "qty": 7200,  "target": 900,  "start": -3,  "days": 11, "delivery_after_end": -2, "profile": "running"},
+  {"line": "L-05", "style": "ZR-PL-1182", "po": "PO-24160", "qty": 9000,  "target": 900,  "start": 9,   "days": 13, "delivery_after_end": 10, "profile": "planned"},
+
+  {"line": "L-06", "style": "UQ-HD-5521", "po": "PO-24130", "qty": 10800, "target": 900,  "start": -10, "days": 18, "delivery_after_end": 6,  "profile": "running"},
+
+  {"line": "L-07", "style": "GP-SH-7314", "po": "PO-24090", "qty": 18000, "target": 1500, "start": -28, "days": 15, "delivery_after_end": 9,  "profile": "completed"},
+  {"line": "L-07", "style": "NX-DR-6105", "po": "PO-24145", "qty": 21000, "target": 1500, "start": -4,  "days": 17, "delivery_after_end": 8,  "profile": "running"},
+  {"line": "L-07", "style": "HM-JK-3310", "po": "PO-24170", "qty": 15000, "target": 1500, "start": 16,  "days": 12, "delivery_after_end": 10, "profile": "planned"},
+
+  {"line": "L-08", "style": "MS-KN-8842", "po": "PO-24135", "qty": 6400,  "target": 800,  "start": 0,   "days": 11, "delivery_after_end": 9,  "profile": "running"}
+]

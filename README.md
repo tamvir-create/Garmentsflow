@@ -1,5 +1,7 @@
 # GarmentFlow
 
+![GarmentFlow banner](doc/banner/GarmentFlow_Banner@2x.png)
+
 **A production planning system for garment factories.** Plan orders on a visual drag-and-drop board, record daily production, watch line capacity, and export reports to Excel.
 
 Built by a production planner with 7 years in the RMG industry, who knows how much planning time is lost to scattered Excel sheets and endless follow-ups.

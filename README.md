@@ -43,59 +43,6 @@ Add screenshots here after you take them, for example:
 | Excel | pandas, openpyxl |
 | Packaging | PyInstaller (Windows `.exe`) |
 
-## How it works
-
-```
-app.py -> reads .env -> connects to PostgreSQL -> creates tables and demo data
-   |-> starts FastAPI on 127.0.0.1 (free port)   backend/
-   |-> opens the PySide6 window showing the app  desktop/
-```
-
-Routes stay thin, and all business rules (capacity checks, calculations, Excel, reports) live in `backend/services/`. The API listens on `127.0.0.1` only.
-
-## Quick start (Windows 11)
-
-**You need:** Python 3.12 (64-bit, with "Add python.exe to PATH"), and a running PostgreSQL server with an empty database named `planning_db`.
-
-```bash
-git clone https://github.com/tamvir-create/garment-flow.git
-cd garment-flow
-
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-
-copy .env.example .env
-```
-
-Open `.env` and put your PostgreSQL password in `DB_PASSWORD`:
-
-```
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=planning_db
-DB_USER=postgres
-DB_PASSWORD=your_password_here
-```
-
-Check the connection, then start the app:
-
-```bash
-python app.py --check
-python app.py
-```
-
-On first start the app creates its own tables (all prefixed `gf_`) and inserts demo data: buyers, styles, lines, users, holidays, 17 orders and about 80 daily records. It never drops your database or touches other tables.
-
-### Demo logins
-
-| Username | Password | Role |
-|---|---|---|
-| `admin` | `Admin@12345` | Administrator |
-| `planner` | `Planner@12345` | Planner |
-| `viewer` | `Viewer@12345` | Viewer (read-only) |
-
-These are demo accounts only. Change the passwords after the first login (sidebar > Password).
 
 ## Business rules
 
@@ -113,47 +60,6 @@ Download the templates from the Excel page or from `templates/`.
 - **Plans:** `Buyer, Style No, PO Number, Order Qty, Delivery Date, Production Line, Daily Target, Start Date, End Date` (optional `Notes`)
 - **Daily production:** `Production Date, Style No, PO Number, Actual Qty` (optional `Production Line, Planned Qty, Remarks`)
 
-Only `.xlsx` files, up to 10 MB and 5,000 rows.
-
-## Tests
-
-```bash
-pip install -r requirements-dev.txt
-python -m pytest
-```
-
-Tests run on a temporary SQLite file by default, so they never touch your data. They cover calculations, authentication and roles, plan rules and capacity conflicts, drag-and-drop moves, reports, and Excel import and export. To run them against PostgreSQL in a throw-away schema, set `GF_TEST_DB=postgres` first.
-
-## Build a Windows .exe
-
-```bash
-pip install -r requirements-dev.txt
-pyinstaller garment_flow.spec --noconfirm
-```
-
-The result is `dist\GarmentFlow\GarmentFlow.exe`. Copy your `.env` next to it before running.
-
-## Project structure
-
-```
-GarmentFlow/
-├── app.py            launcher
-├── backend/          FastAPI app: core, api, routes, services
-├── database/         schema, migrations, seed data, init_db
-├── desktop/          PySide6 window
-├── frontend/         HTML, CSS, JavaScript
-├── templates/        Excel import templates
-├── tests/            automated tests
-└── tools/            helper scripts
-```
-
-## Security
-
-- Passwords are hashed with PBKDF2-HMAC-SHA256 (salted, 600,000 iterations). Five wrong passwords lock an account for 5 minutes.
-- Sessions use an `HttpOnly`, `SameSite=Strict` cookie, and only the token's hash is stored.
-- State-changing requests need a CSRF header, and every endpoint checks the user's role on the server.
-- All SQL is parameterized, UI text is escaped, and a strict Content-Security-Policy is set.
-- The real `.env` is excluded by `.gitignore`. Never commit it.
 
 ## Author
 

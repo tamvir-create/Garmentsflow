@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # GarmentFlow
 
 **A production planning system for garment factories.** Plan orders on a visual drag-and-drop board, record daily production, watch line capacity, and export reports to Excel.
@@ -6,6 +5,12 @@
 Built by a production planner with 7 years in the RMG industry, who knows how much planning time is lost to scattered Excel sheets and endless follow-ups.
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-336791) ![PySide6](https://img.shields.io/badge/PySide6-desktop-41cd52)
+
+## Demo video
+
+[![Watch the GarmentFlow demo](https://img.youtube.com/vi/FqVqnhJpD1s/maxresdefault.jpg)](https://www.youtube.com/watch?v=FqVqnhJpD1s)
+
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=FqVqnhJpD1s)
 
 <!--
 Add screenshots here after you take them, for example:
@@ -45,49 +50,9 @@ app.py -> reads .env -> connects to PostgreSQL -> creates tables and demo data
 ```
 
 Routes stay thin, and all business rules (capacity checks, calculations, Excel, reports) live in `backend/services/`. The API listens on `127.0.0.1` only.
-=======
-# GARMENT FLOW
-
-A production planning system for garment factories. See every order, every sewing line and every day's output on one visual schedule, so delays show up before they reach the shipping dock.
-
-Pilot project, built while learning software development, with help from [Claude](https://claude.ai) by Anthropic. All data shown is demo data.
-
-## Features
-
-- Drag-and-drop Gantt planning board with Day / Week / Month zoom
-- Capacity guard: daily load vs line capacity (green / orange / red)
-- Live KPIs: target, actual, gap and achievement %
-- Daily production entry with gap calculated instantly
-- 6 reports (daily, weekly, monthly, line, style, planned vs actual)
-- Excel import with row-by-row validation, and Excel export
-- Roles: Admin, Planner, Viewer
-- Runs offline as a Windows desktop app
-- Automated tests with pytest
-
-## Tech stack
-
-Python, FastAPI, PostgreSQL, PySide6, HTML / CSS / JavaScript, pandas, openpyxl
-
-## Run it
-
-```bash
-pip install -r requirements.txt
-copy .env.example .env      # then enter your PostgreSQL password
-python app.py
-```
-
-Demo login: `admin` / `Admin@12345` (change after first login)
-
-## Demo Video
-
-[![Watch the demo](docs/banner.jpg)](https://youtu.be/FqVqnhJpD1s)
-
-[Watch the demo on YouTube](https://youtu.be/FqVqnhJpD1s)
->>>>>>> 4c3e3b4 (Add professional README with demo video)
 
 ## Quick start (Windows 11)
 
-<<<<<<< HEAD
 **You need:** Python 3.12 (64-bit, with "Add python.exe to PATH"), and a running PostgreSQL server with an empty database named `planning_db`.
 
 ```bash
@@ -193,6 +158,3 @@ GarmentFlow/
 **Tamvirul Islam** | RMG production planner, learning AI chatbot development and automation
 
 [GitHub](https://github.com/tamvir-create) | [LinkedIn](https://www.linkedin.com/in/tamvirul-islam-nahid/) | [Portfolio](https://tamvir-create.github.io)
-=======
-Developed by **Md. Tamvirul Islam** · Built with Claude
->>>>>>> 4c3e3b4 (Add professional README with demo video)
